@@ -11,3 +11,9 @@ body {
     font-size: 72px;
     line-height: 1;
 }
+.first_name {
+  width: 50%;
+  color: #ae45ff;
+  font-family: sans-serif;
+  font-size: medium;
+}
